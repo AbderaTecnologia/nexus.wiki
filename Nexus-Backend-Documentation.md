@@ -1,5 +1,3 @@
-# Nexus Backend Documentation
-
 ## Project Overview
 Nexus is a modular backend system built with .NET 9.0, following clean architecture principles and domain-driven design (DDD). The system is containerized using Docker and uses PostgreSQL as its database.
 
